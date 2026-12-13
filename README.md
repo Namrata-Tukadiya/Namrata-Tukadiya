@@ -18,18 +18,16 @@ Department of Physics, Faculty of Science, The M S University of Baroda, Vadodar
 
 ## 🛠️ Tools
 `VASP` · `Quantum ESPRESSO` · `SCAPS-1D` · `COMSOL` · `Python` · `scikit-learn` · `XGBoost` · `LaTeX`
-
-## 📂 Featured project
-| Project | What it does |
-|---|---|
-| [Inverse ML model](https://github.com/Namrata-Tukadiya/Inverse-ML-model-) | Machine-learning screening of Materials Project compounds for solid-state electrolyte and cathode coating candidates |
-
 ## 📄 Solar cell research data
 | Year | Paper | Journal | Data |
 |---|---|---|---|
 | 2025 | [Machine learning and SCAPS-1D based prediction and validation of RbGeBr3 perovskite solar cell](https://doi.org/10.1016/j.solener.2025.113760) | *Solar Energy* 312, 11 | [Repository](https://github.com/Namrata-Tukadiya/ML-Predicted-RbGeBr3-solarcell) |
 | 2026 | [Investigation on the Electronic, Optical, Mechanical, and Photovoltaic Properties of CuZn2InS4 Quaternary Chalcogenide](https://doi.org/10.1021/acsaem.6c01592) | *ACS Applied Energy Materials* | [Repository](https://github.com/Namrata-Tukadiya/CuZn2InS4-DFT-SCAPS) |
 | 2026 | [Investigation on electronic, optical, thermal and photovoltaic properties of AgBiOS oxychalcogenide](https://doi.org/10.1016/j.solener.2025.113760) | *Solar Energy* 300, 113760 | [Google Scholar](https://doi.org/10.1016/j.solener.2026.114580) |
+## 📂 Featured project
+| Project | What it does |
+|---|---|
+| [Inverse ML model](https://github.com/Namrata-Tukadiya/Inverse-ML-model-) | Machine-learning screening of Materials Project compounds for solid-state electrolyte and cathode coating candidates |
 
 ## 🤝 Collaboration
 I am happy to discuss work on photovoltaic materials, DFT, device simulation and materials informatics.
