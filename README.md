@@ -1,4 +1,4 @@
-# Hi, I'm Namrata A. Tukadiya 👋
+# Hi, I'm Namrata A. Tukadiya 
 
 **Researcher in computational materials and solar cells**
 Department of Physics, Faculty of Science, The M S University of Baroda, Vadodara, India
