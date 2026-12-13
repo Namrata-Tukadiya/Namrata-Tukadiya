@@ -28,7 +28,7 @@ Department of Physics, Faculty of Science, The M S University of Baroda, Vadodar
 | Year | Paper | Journal | Data |
 |---|---|---|---|
 | 2025 | [Machine learning and SCAPS-1D based prediction and validation of RbGeBr3 perovskite solar cell](https://doi.org/10.1016/j.solener.2025.113760) | *Solar Energy* 300, 113760 | [Repository](https://github.com/Namrata-Tukadiya/ML-Predicted-RbGeBr3-solarcell) |
-| 2026 | [Investigation on the Electronic, Optical, Mechanical, and Photovoltaic Properties of CuZn2InS4 Quaternary Chalcogenide](https://doi.org/10.1021/acsaem.6c01592) | *ACS Applied Energy Materials* | Coming soon |
+| 2026 | [Investigation on the Electronic, Optical, Mechanical, and Photovoltaic Properties of CuZn2InS4 Quaternary Chalcogenide](https://doi.org/10.1021/acsaem.6c01592) | *ACS Applied Energy Materials* | [Repository](https://github.com/Namrata-Tukadiya/CuZn2InS4-DFT-SCAPS) |
 
 ## 🤝 Collaboration
 I am happy to discuss work on photovoltaic materials, DFT, device simulation and materials informatics.
